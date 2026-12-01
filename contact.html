@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Consultation — The D-Ledge Agency</title>
+<meta name="description" content="Book a consultation with The D-Ledge Agency — tell us about your project and we'll help you build a brand people remember.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Book a Consultation — The D-Ledge Agency">
+<meta property="og:description" content="Tell us a bit about your business and what you need. We'll get back to you to schedule a time to talk.">
+<meta property="og:image" content="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="nav-inner">
+    <a href="index.html" class="brand-logo">
+      <img src="logo.png" alt="The D-Ledge Agency">
+    </a>
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="about.html">Who We Are</a>
+      <a href="services.html">What We Do</a>
+      <a href="work.html">Our Work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="nav-cta">Book a Consultation</a>
+    <button class="menu-toggle" aria-label="Toggle menu"><span></span></button>
+  </div>
+</header>
+
+<div class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">Let's Build Something Great</span>
+    <h1>Book a consultation.</h1>
+    <p>Choose a package below, or pick exactly what you need — then tell us a bit about your project.</p>
+  </div>
+</div>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Packages</span>
+      <h2>Choose how we work together.</h2>
+      <p style="font-size: 13.5px; color: var(--brown-deep);">Prices shown in Ghana Cedis (GHS).</p>
+    </div>
+    <div class="package-carousel reveal">
+      <div class="package-card">
+        <span class="plan-name">Starter Brand</span>
+        <div class="price"><span class="cur">GHS</span> 1,500</div>
+        <p class="desc">A solid foundation for a new business getting its identity in order.</p>
+        <ul>
+          <li>Logo Design</li>
+          <li>Brand Identity &amp; Guidelines</li>
+        </ul>
+        <a href="#booking-form" class="btn btn-outline pkg-select" data-services="Logo Design,Brand Identity &amp; Guidelines">Select This Package</a>
+      </div>
+
+      <div class="package-card featured">
+        <span class="badge">Most Popular</span>
+        <span class="plan-name">Growth Package</span>
+        <div class="price"><span class="cur">GHS</span> 4,000</div>
+        <p class="desc">For businesses ready to launch a full identity and a website that converts.</p>
+        <ul>
+          <li>Logo Design</li>
+          <li>Brand Identity &amp; Guidelines</li>
+          <li>Website Design (up to 5 pages)</li>
+        </ul>
+        <a href="#booking-form" class="btn btn-solid pkg-select" data-services="Logo Design,Brand Identity &amp; Guidelines,Website Design">Select This Package</a>
+      </div>
+
+      <div class="package-card">
+        <span class="plan-name">Full Brand Package</span>
+        <div class="price"><span class="cur">GHS</span> 4,500</div>
+        <p class="desc">Everything you need to launch and market your brand from day one.</p>
+        <ul>
+          <li>Logo Design</li>
+          <li>Brand Identity &amp; Guidelines</li>
+          <li>Website Design (up to 5 pages)</li>
+          <li>Marketing Materials Starter Set</li>
+        </ul>
+        <a href="#booking-form" class="btn btn-outline pkg-select" data-services="Logo Design,Brand Identity &amp; Guidelines,Website Design,Marketing Materials">Select This Package</a>
+      </div>
+    </div>
+    <p class="work-note">Prefer to mix and match? Scroll down to build your own selection.</p>
+  </div>
+</section>
+
+<section id="booking-form">
+  <div class="wrap">
+    <div class="path-toggle">
+      <button type="button" class="path-btn active" data-path="consultation">Not Sure Yet? Book a Consultation</button>
+      <button type="button" class="path-btn" data-path="brief">Know Your Vision? Submit a Brand Brief</button>
+    </div>
+    <p class="path-desc" id="pathDescConsultation">Tell us a bit about your business and what you need — we'll walk you through the options and help shape the direction together.</p>
+    <p class="path-desc" id="pathDescBrief" style="display:none;">Already know your colors, fonts, and logo direction? Hand us the specifics below and skip the discovery process — since the direction is already set, this path often means a faster turnaround.</p>
+  </div>
+
+  <div class="wrap grid-2">
+    <div class="reveal">
+      <!--
+        HOW THESE FORMS WORK
+        Both forms submit to FormSubmit.co, a free service that emails
+        submissions straight to dledgeagency@gmail.com — no backend
+        server needed.
+
+        BEFORE THIS SITE GOES LIVE:
+        Submit each form once yourself. FormSubmit will send a
+        confirmation email to dledgeagency@gmail.com the first time
+        each form is used — click the link inside it to activate
+        delivery for that form. After that, submissions arrive
+        automatically.
+      -->
+
+      <!-- PATH 1: Consultation — for clients who want guidance -->
+      <form id="consultationForm" class="booking" action="https://formsubmit.co/dledgeagency@gmail.com" method="POST" enctype="multipart/form-data">
+        <input type="hidden" name="_subject" value="New consultation request — The D-Ledge Agency">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="Request Type" value="Consultation (needs guidance)">
+
+        <div class="full">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="Name" required>
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="Email" required>
+        </div>
+
+        <div>
+          <label for="phone">Phone (optional)</label>
+          <input type="tel" id="phone" name="Phone">
+        </div>
+
+        <div class="full">
+          <label>What Do You Need? <span style="text-transform:none; letter-spacing:0; color: var(--brown-deep);">(select all that apply)</span></label>
+          <div class="check-group" id="serviceChecks">
+            <label class="check-item"><input type="checkbox" name="Services" value="Logo Design"><span>Logo Design — GHS 500</span></label>
+            <label class="check-item"><input type="checkbox" name="Services" value="Brand Identity & Guidelines"><span>Brand Identity &amp; Guidelines — GHS 1,000</span></label>
+            <label class="check-item"><input type="checkbox" name="Services" value="Website Design"><span>Website Design (up to 5 pages) — GHS 3,000</span></label>
+            <label class="check-item"><input type="checkbox" name="Services" value="E-Commerce Website"><span>E-Commerce Website — from GHS 4,000</span></label>
+            <label class="check-item"><input type="checkbox" name="Services" value="Social Media Branding"><span>Social Media Branding — Quote on Request</span></label>
+            <label class="check-item"><input type="checkbox" name="Services" value="Marketing Materials"><span>Marketing Materials (flyers, stationery, etc.) — Quote on Request</span></label>
+            <label class="check-item"><input type="checkbox" name="Services" value="Business Systems / Automation"><span>Business Systems / Automation — Quote on Request</span></label>
+            <label class="check-item"><input type="checkbox" name="Services" value="Not Sure Yet"><span>Not Sure Yet — Let's Talk</span></label>
+          </div>
+          <p style="font-size: 12.5px; color: var(--brown-deep); margin-top: 10px;">Prices shown in Ghana Cedis (GHS). Booking multiple services together may qualify for package pricing above.</p>
+        </div>
+
+        <div>
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" name="Preferred Date" required>
+        </div>
+
+        <div>
+          <label for="time">Preferred Time</label>
+          <input type="time" id="time" name="Preferred Time">
+        </div>
+
+        <div class="full">
+          <label for="message">Tell Us About Your Project</label>
+          <textarea id="message" name="Message" placeholder="What are you building, and what would you like help with?"></textarea>
+        </div>
+
+        <div class="full">
+          <label for="cfiles">Upload Files <span style="text-transform:none; letter-spacing:0; color: var(--brown-deep);">(optional — reference images, inspiration)</span></label>
+          <div class="file-drop">
+            <input type="file" id="cfiles" name="Attachments" multiple accept="image/*,.pdf">
+            <p class="file-hint">Images or PDFs, up to 10MB total. These will be attached directly to the email we receive.</p>
+          </div>
+        </div>
+
+        <div class="full">
+          <button type="submit" class="btn btn-solid">Submit Booking Request</button>
+        </div>
+      </form>
+
+      <!-- PATH 2: Brand Brief — for clients who already know their direction -->
+      <form id="briefForm" class="booking" action="https://formsubmit.co/dledgeagency@gmail.com" method="POST" enctype="multipart/form-data" style="display:none;">
+        <input type="hidden" name="_subject" value="New brand brief — The D-Ledge Agency">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="Request Type" value="Brand Brief (has a clear vision)">
+
+        <div class="full">
+          <label for="bname">Full Name</label>
+          <input type="text" id="bname" name="Name" required>
+        </div>
+
+        <div>
+          <label for="bemail">Email</label>
+          <input type="email" id="bemail" name="Email" required>
+        </div>
+
+        <div>
+          <label for="bphone">Phone (optional)</label>
+          <input type="tel" id="bphone" name="Phone">
+        </div>
+
+        <div class="full">
+          <label for="bbusiness">Business Name</label>
+          <input type="text" id="bbusiness" name="Business Name" required>
+        </div>
+
+        <div class="full">
+          <label>What Do You Need? <span style="text-transform:none; letter-spacing:0; color: var(--brown-deep);">(select all that apply)</span></label>
+          <div class="check-group" id="briefServiceChecks">
+            <label class="check-item"><input type="checkbox" name="Services" value="Logo Design"><span>Logo Design — GHS 500</span></label>
+            <label class="check-item"><input type="checkbox" name="Services" value="Brand Identity & Guidelines"><span>Brand Identity &amp; Guidelines — GHS 1,000</span></label>
+            <label class="check-item"><input type="checkbox" name="Services" value="Website Design"><span>Website Design (up to 5 pages) — GHS 3,000</span></label>
+            <label class="check-item"><input type="checkbox" name="Services" value="E-Commerce Website"><span>E-Commerce Website — from GHS 4,000</span></label>
+            <label class="check-item"><input type="checkbox" name="Services" value="Social Media Branding"><span>Social Media Branding — Quote on Request</span></label>
+            <label class="check-item"><input type="checkbox" name="Services" value="Marketing Materials"><span>Marketing Materials (flyers, stationery, etc.) — Quote on Request</span></label>
+            <label class="check-item"><input type="checkbox" name="Services" value="Business Systems / Automation"><span>Business Systems / Automation — Quote on Request</span></label>
+          </div>
+        </div>
+
+        <div class="full">
+          <label>Brand Colors <span style="text-transform:none; letter-spacing:0; color: var(--brown-deep);">(pick a starting palette, then fine-tune each color below)</span></label>
+          <div class="palette-grid" id="paletteGrid">
+            <div class="palette-swatch" data-primary="#FDF8F0" data-secondary="#8B6E5F" data-accent="#2C2220">
+              <span class="dots"><span style="background:#FDF8F0;"></span><span style="background:#8B6E5F;"></span><span style="background:#2C2220;"></span></span>
+              <span class="pname">Warm Neutral</span>
+            </div>
+            <div class="palette-swatch" data-primary="#CA931E" data-secondary="#26492B" data-accent="#FFFDF8">
+              <span class="dots"><span style="background:#CA931E;"></span><span style="background:#26492B;"></span><span style="background:#FFFDF8;"></span></span>
+              <span class="pname">Elegant Gold &amp; Green</span>
+            </div>
+            <div class="palette-swatch" data-primary="#F4A6C1" data-secondary="#FCE4EC" data-accent="#7A3B4A">
+              <span class="dots"><span style="background:#F4A6C1;"></span><span style="background:#FCE4EC;"></span><span style="background:#7A3B4A;"></span></span>
+              <span class="pname">Soft Pink &amp; Rose</span>
+            </div>
+            <div class="palette-swatch" data-primary="#1F3A5F" data-secondary="#C9A227" data-accent="#F5F1E8">
+              <span class="dots"><span style="background:#1F3A5F;"></span><span style="background:#C9A227;"></span><span style="background:#F5F1E8;"></span></span>
+              <span class="pname">Navy &amp; Gold</span>
+            </div>
+            <div class="palette-swatch" data-primary="#111111" data-secondary="#FFFFFF" data-accent="#888888">
+              <span class="dots"><span style="background:#111111;"></span><span style="background:#FFFFFF;"></span><span style="background:#888888;"></span></span>
+              <span class="pname">Bold Black &amp; White</span>
+            </div>
+            <div class="palette-swatch" data-primary="#0E4D64" data-secondary="#4FB0AE" data-accent="#EAF6F6">
+              <span class="dots"><span style="background:#0E4D64;"></span><span style="background:#4FB0AE;"></span><span style="background:#EAF6F6;"></span></span>
+              <span class="pname">Ocean Blue &amp; Teal</span>
+            </div>
+            <div class="palette-swatch" data-primary="#C1663F" data-secondary="#8A9A5B" data-accent="#F1EAE0">
+              <span class="dots"><span style="background:#C1663F;"></span><span style="background:#8A9A5B;"></span><span style="background:#F1EAE0;"></span></span>
+              <span class="pname">Terracotta &amp; Sage</span>
+            </div>
+            <div class="palette-swatch" data-primary="" data-secondary="" data-accent="">
+              <span class="dots"><span style="background:linear-gradient(135deg,#ccc,#eee);"></span></span>
+              <span class="pname">Custom — set below</span>
+            </div>
+          </div>
+
+          <div class="color-role-grid">
+            <div class="color-role">
+              <label for="colorPrimary">Primary Color</label>
+              <input type="color" id="colorPrimary" name="Primary Color" value="#8B6E5F">
+              <div class="hex" id="hexPrimary">#8B6E5F</div>
+            </div>
+            <div class="color-role">
+              <label for="colorSecondary">Secondary Color</label>
+              <input type="color" id="colorSecondary" name="Secondary Color" value="#2C2220">
+              <div class="hex" id="hexSecondary">#2C2220</div>
+            </div>
+            <div class="color-role">
+              <label for="colorAccent">Accent Color <span style="text-transform:none; letter-spacing:0;">(optional)</span></label>
+              <input type="color" id="colorAccent" name="Accent Color" value="#FDF8F0">
+              <div class="hex" id="hexAccent">#FDF8F0</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="full">
+          <label for="bfonts">Font Style</label>
+          <input type="text" id="bfonts" name="Font Style" placeholder="e.g. elegant serif, playful rounded, minimal sans-serif">
+        </div>
+
+        <div class="full">
+          <label for="blogo">Logo Direction</label>
+          <textarea id="blogo" name="Logo Direction" placeholder="Describe the icon, symbol, or feeling you want your logo to have. Have an existing logo or reference images? Attach them below."></textarea>
+        </div>
+
+        <div class="full">
+          <label for="bfiles">Upload Files <span style="text-transform:none; letter-spacing:0; color: var(--brown-deep);">(optional — existing logo, reference images, inspiration)</span></label>
+          <div class="file-drop">
+            <input type="file" id="bfiles" name="Attachments" multiple accept="image/*,.pdf">
+            <p class="file-hint">Images or PDFs, up to 10MB total. These will be attached directly to the email we receive.</p>
+          </div>
+        </div>
+
+        <div class="full">
+          <label for="binspo">Inspiration Links <span style="text-transform:none; letter-spacing:0; color: var(--brown-deep);">(optional)</span></label>
+          <input type="text" id="binspo" name="Inspiration Links" placeholder="Pinterest board, Instagram accounts, or websites you like">
+        </div>
+
+        <div class="full">
+          <label for="bmessage">Anything Else We Should Know?</label>
+          <textarea id="bmessage" name="Message" placeholder="Additional notes about your vision or project"></textarea>
+        </div>
+
+        <div class="full">
+          <button type="submit" class="btn btn-solid">Submit Brand Brief</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="bracket-frame reveal">
+      <div class="card" style="border:none; background: var(--white);">
+        <span class="num">Get In Touch</span>
+        <h3>Prefer to reach out directly?</h3>
+        <p style="margin-bottom: 14px;">Email: dledgeagency@gmail.com</p>
+        <p style="margin-bottom: 14px;">Phone: 0593 764 210</p>
+        <p style="margin-bottom: 14px;">Based in Accra, Ghana — working with clients everywhere.</p>
+        <p>We typically respond within 1–2 business days to confirm your consultation time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="logo.png" alt="The D-Ledge Agency" style="height: 46px; margin-bottom: 16px;">
+        <p style="max-width: 320px;">A creative branding studio helping businesses gain the exposure they deserve.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <a href="about.html">Who We Are</a>
+        <a href="services.html">What We Do</a>
+        <a href="work.html">Our Work</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Get In Touch</h4>
+        <a href="contact.html">Book a Consultation</a>
+        <p>dledgeagency@gmail.com</p>
+        <p>0593 764 210</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 The D-Ledge Agency. All rights reserved.</span>
+      <span>#TheDLedgeAgency</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
