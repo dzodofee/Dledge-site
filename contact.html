@@ -114,10 +114,11 @@
       -->
 
       <!-- PATH 1: Consultation — for clients who want guidance -->
-      <form id="consultationForm" class="booking" action="https://formsubmit.co/dledgeagency@gmail.com" method="POST" enctype="multipart/form-data">
+      <form id="consultationForm" class="booking" action="https://formsubmit.co/dledgeagency@gmail.com" method="POST">
         <input type="hidden" name="_subject" value="New consultation request — The D-Ledge Agency">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://dledge.agency/contact.html">
         <input type="hidden" name="Request Type" value="Consultation (needs guidance)">
 
         <div class="full">
@@ -166,23 +167,16 @@
         </div>
 
         <div class="full">
-          <label for="cfiles">Upload Files <span style="text-transform:none; letter-spacing:0; color: var(--brown-deep);">(optional — reference images, inspiration)</span></label>
-          <div class="file-drop">
-            <input type="file" id="cfiles" name="Attachments" multiple accept="image/*,.pdf">
-            <p class="file-hint">Images or PDFs, up to 10MB total. These will be attached directly to the email we receive.</p>
-          </div>
-        </div>
-
-        <div class="full">
           <button type="submit" class="btn btn-solid">Submit Booking Request</button>
         </div>
       </form>
 
       <!-- PATH 2: Brand Brief — for clients who already know their direction -->
-      <form id="briefForm" class="booking" action="https://formsubmit.co/dledgeagency@gmail.com" method="POST" enctype="multipart/form-data" style="display:none;">
+      <form id="briefForm" class="booking" action="https://formsubmit.co/dledgeagency@gmail.com" method="POST" style="display:none;">
         <input type="hidden" name="_subject" value="New brand brief — The D-Ledge Agency">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://dledge.agency/contact.html">
         <input type="hidden" name="Request Type" value="Brand Brief (has a clear vision)">
 
         <div class="full">
@@ -285,14 +279,6 @@
         </div>
 
         <div class="full">
-          <label for="bfiles">Upload Files <span style="text-transform:none; letter-spacing:0; color: var(--brown-deep);">(optional — existing logo, reference images, inspiration)</span></label>
-          <div class="file-drop">
-            <input type="file" id="bfiles" name="Attachments" multiple accept="image/*,.pdf">
-            <p class="file-hint">Images or PDFs, up to 10MB total. These will be attached directly to the email we receive.</p>
-          </div>
-        </div>
-
-        <div class="full">
           <label for="binspo">Inspiration Links <span style="text-transform:none; letter-spacing:0; color: var(--brown-deep);">(optional)</span></label>
           <input type="text" id="binspo" name="Inspiration Links" placeholder="Pinterest board, Instagram accounts, or websites you like">
         </div>
@@ -316,6 +302,7 @@
         <p style="margin-bottom: 14px;">Phone: 0593 764 210</p>
         <p style="margin-bottom: 14px;">Based in Accra, Ghana — working with clients everywhere.</p>
         <p>We typically respond within 1–2 business days to confirm your consultation time.</p>
+        <p style="margin-top:14px;">Have reference images or an existing logo? Email them to dledgeagency@gmail.com after you submit.</p>
       </div>
     </div>
   </div>
